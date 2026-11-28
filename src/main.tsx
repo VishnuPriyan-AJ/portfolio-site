@@ -2,9 +2,9 @@ import React from "react"
 import ReactDOM from "react-dom/client"
 import { HomePage, ProjectPage } from "@/app"
 import "@/styles.css"
-import "@/sections.css"
 import "@/autobiography.css"
 import "@/world.css"
+import "@/fuse-ai.css"
 
 const isProjectPage = window.location.pathname.endsWith("project.html")
 ReactDOM.createRoot(document.getElementById("root")!).render(
