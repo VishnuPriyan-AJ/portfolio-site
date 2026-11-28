@@ -51,7 +51,7 @@ export const site = {
       slug: "fuse-ai",
       title: "Fuse AI",
       category: "live",
-      summary: "Case study content coming soon. Add the product context, decisions and measurable outcome here.",
+      summary: "A conversational fleet assistant that turned vehicle data into trusted answers and actionable recommendations.",
       tags: ["AI", "Product"],
       image: "",
       sections: [],

@@ -16,9 +16,11 @@ Install dependencies with `npm install`, start the development server with `npm 
 
 ## Deploy
 
-## Updating the protected case study
+## Updating protected case studies
 
-The Vehicle Recovery Console source is intentionally kept out of the public repository because it contains confidential work. Keep a local copy at `case-studies/vehicle-recovery/source.html`, then run `CASESTUDY_PASSWORD=... npm run build:case-study` to generate the encrypted payload at `public/case-studies/vehicle-recovery/locked-payload.json`. The native React route at `project.html?slug=vehicle-recovery-console` renders the public case study and unlocks the protected sections in the browser after successful decryption. The password is never written to the repository. This protects against casual and technical viewing but remains dependent on password strength; server-side access control is the stronger future option. Web Crypto requires HTTPS or localhost.
+Keep confidential source files out of the public repository at `case-studies/vehicle-recovery/source.html` and `case-studies/fuse-ai/source.html`. Set `CASESTUDY_PASSWORD` in your local environment, then run `npm run build:case-study` to generate encrypted payloads for both projects under `public/case-studies/`. To rebuild only one payload, also set `CASESTUDY_TARGET` to `vehicle-recovery` or `fuse-ai`.
+
+The React routes at `project.html?slug=vehicle-recovery-console` and `project.html?slug=fuse-ai` show public summaries and unlock protected sections in the browser after successful decryption. The password is never written to the repository. This protects against casual and technical viewing but remains dependent on password strength; server-side access control is the stronger future option. Web Crypto requires HTTPS or localhost.
 
 GitHub Actions builds and publishes the site to GitHub Pages when changes are pushed to `master`. The Vite base path is configured for this repository's Pages URL: `https://vishnupriyan-aj.github.io/portfolio-site/`.
 

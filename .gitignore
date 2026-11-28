@@ -5,3 +5,7 @@ dist/
 .env
 .env.*
 case-studies/**/source.html
+
+.agents/
+.claude/
+skills-lock.json
